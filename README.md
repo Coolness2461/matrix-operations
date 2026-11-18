@@ -17,13 +17,13 @@ We will call such matrices nAxmA for matrix A and nBxmB for matrix B.
 ## Usage
 
 The input is of the form:
-./operations <print_flag> <operation> <Matrix dimensions>
+'./operations <print_flag> <operation> <Matrix dimensions>'
 
-<print_flag> takes input 0 or 1. Typing 0 will do the computation but not print in the terminal while 1 will do the computation and print the matrix(es) and the corresponding solution.
+'<print_flag>' takes input 0 or 1. Typing 0 will do the computation but not print in the terminal while 1 will do the computation and print the matrix(es) and the corresponding solution.
 
-<operation> has 5 different inputs. +, -, \*, T, s (More details about each below)
+'<operation>' has 5 different inputs. +, -, \*, T, s (More details about each below)
 
-<Matrix dimensions> takes input for nA mA nB mB provided each is a value >0 (If using operation T you will only need to input for nA mA and not nB mB)
+'<Matrix dimensions>' takes input for nA mA nB mB provided each is a value >0 (If using operation T you will only need to input for nA mA and not nB mB)
 
 ## Operations
 
