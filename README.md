@@ -76,7 +76,3 @@ Makefile will make this automated with command make.
 - While in the correct directory with all the necessary files use the command line
 - `make`
 - All files should compile on their own and run the same way described in Usage
-
-## Author
-
-Tyler Beattie
