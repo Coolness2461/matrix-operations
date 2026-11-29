@@ -65,6 +65,8 @@ Matrix operations are implemented manually without relying on external mathemati
 
 Gaussian elimination is used to solve systems of linear equations in the form Ax = B.
 
+Both matrices A and B are filled with random numbers between -10 and 10.
+
 ## Compilation
 
 Compile the source files using a C compiler such as GCC.
